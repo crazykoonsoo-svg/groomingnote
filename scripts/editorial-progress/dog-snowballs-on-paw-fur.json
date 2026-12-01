@@ -1,0 +1,34 @@
+{
+  "series": "그루밍노트 애견미용 20편",
+  "item": 1,
+  "keyword": "강아지 털 눈덩이",
+  "title": "눈길 산책 후 강아지 털에 붙은 눈덩이, 어떻게 떼어낼까?",
+  "url": "https://groomingnote.co.kr/homecare/dog-snowballs-on-paw-fur/",
+  "stamp": "2026-12-01T20:02:01+09:00",
+  "sources_checked": "2026-12-01",
+  "sources": {
+    "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-information/winter-safety-tips": "발가락 사이의 눈 뭉치, 산책 후 발·다리·배의 제설제 제거, 동상·저체온 의심 시 즉시 진료.",
+    "https://vcahospitals.com/resources/conditions-dog/skin-coat/four-strategies-for-cold-weather-paw-protection": "눈과 얼음 축적, 발 정돈과 부츠, 염분에 노출된 발을 미지근한 물로 씻고 수건을 사용하는 관리.",
+    "https://spca.bc.ca/wp-content/uploads/2026/02/PFH-Toolkit-Animal-Care-Resources-All.pdf#page=45": "산책 후 미지근한 물과 수건, 동상과 저체온 의심 신호.",
+    "https://downloads.ctfassets.net/rt5zmd3ipxai/29RCYzYdFbBb3gEFHZWQmi/47c23cdfdb38b5832f04f3d3ac53ded1/105078_cherry_hill_safety_flyer_v1_020119.pdf#page=1": "발가락 털에 형성된 눈 뭉치에 따뜻한 물을 천천히 대서 분리하는 방법."
+  },
+  "duplicate_review": {
+    "main_before_release": "a294a4f8a9912bf41207f9491919b07cdcbee550",
+    "baseline_pages_run": 45742700227,
+    "latest_public_rss_item": "https://groomingnote.co.kr/homecare/dog-stool-change-vet-checklist/",
+    "matching_public_article": null,
+    "https://groomingnote.co.kr/homecare/dog-paw-cleaning-after-walk/": "먼지·흙 등 오염 범위에 따른 평소 씻기. 새 글은 얼거나 젖은 눈의 부분 제거, 염분 노출과 이후 발 디디기.",
+    "https://groomingnote.co.kr/homecare/winter-coat-length-at-home/": "겨울 털 길이와 부분미용 범위. 새 글은 이미 눈이 붙은 날의 귀가 직후 관리.",
+    "https://groomingnote.co.kr/homecare/dog-grass-seeds-after-walk/": "풀씨를 찾고 박힌 이물을 확인하는 글. 눈을 물로 녹이는 이번 주제와 제거 기준이 다름."
+  },
+  "images": {
+    "breed": "티베탄 테리어",
+    "scene": "눈길 귀가, 눈이 묻은 앞발, 미지근한 물 헹굼, 수건 건조, 정리 후 걸음 관찰",
+    "alt_count": 5,
+    "hero_review_sizes": [
+      160,
+      320
+    ]
+  },
+  "publication": "Pages에서 HTTP 200 및 제목 확인 후 최초 실제 확인 시각을 발행 PR에 기록."
+}
