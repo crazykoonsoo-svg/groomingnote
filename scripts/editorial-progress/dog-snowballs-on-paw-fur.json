@@ -19,7 +19,8 @@
     "matching_public_article": null,
     "https://groomingnote.co.kr/homecare/dog-paw-cleaning-after-walk/": "먼지·흙 등 오염 범위에 따른 평소 씻기. 새 글은 얼거나 젖은 눈의 부분 제거, 염분 노출과 이후 발 디디기.",
     "https://groomingnote.co.kr/homecare/winter-coat-length-at-home/": "겨울 털 길이와 부분미용 범위. 새 글은 이미 눈이 붙은 날의 귀가 직후 관리.",
-    "https://groomingnote.co.kr/homecare/dog-grass-seeds-after-walk/": "풀씨를 찾고 박힌 이물을 확인하는 글. 눈을 물로 녹이는 이번 주제와 제거 기준이 다름."
+    "https://groomingnote.co.kr/homecare/dog-grass-seeds-after-walk/": "풀씨를 찾고 박힌 이물을 확인하는 글. 눈을 물로 녹이는 이번 주제와 제거 기준이 다름.",
+    "rechecked_before_merge_kst": "2026-12-01T20:03:20+09:00"
   },
   "images": {
     "breed": "티베탄 테리어",
@@ -30,5 +31,33 @@
       320
     ]
   },
-  "publication": "Pages에서 HTTP 200 및 제목 확인 후 최초 실제 확인 시각을 발행 PR에 기록."
+  "publication": {
+    "pr": 179,
+    "main_sha": "02e05ddc7a8eb2d28dbf981302bf8718afcdbb99",
+    "pages_run": 46632720930,
+    "pages_result": "success",
+    "public_confirmed_kst": "2026-12-01T20:05:00+09:00",
+    "verified": [
+      "HTTP 200 및 실제 제목",
+      "홈과 애견미용정보 목록",
+      "canonical, BlogPosting, 게시 시각",
+      "사이트맵과 RSS 각 1건, 발행 시각 일치",
+      "관련 글 3개 HTTP 200",
+      "이미지 5장 및 alt 5개, 대표 160·320px 포함 파일 바이트 일치",
+      "공개 HTML 및 공개 CSS와 동일한 파일을 브라우저 337·449 CSS px에서 검수, 가로 넘침 없음"
+    ],
+    "naver": {
+      "submission": "deferred",
+      "reason": "서치어드바이저 사이트 목록이 네이버 로그인 화면으로 이동하여 그루밍노트 HTTPS 속성과 기존 접수 목록을 확인할 수 없음.",
+      "index": "unverified"
+    }
+  },
+  "progress": {
+    "completed": 1,
+    "total": 20,
+    "next_item": 6,
+    "next_topic": "강아지 컨디셔너, 헹구는 제품과 그대로 두는 제품은 어떻게 구분할까?",
+    "next_slot_kst": "2026-12-03T20:00:00+09:00",
+    "minimum_next_deployment_kst": "2026-12-01T21:05:00+09:00"
+  }
 }
