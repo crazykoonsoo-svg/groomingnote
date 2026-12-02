@@ -27,5 +27,22 @@
       320
     ]
   },
-  "publication": "공개 확인 후 기록"
+  "publication": {
+    "pr": 181,
+    "main_sha": "46958febf62c8fd1394212256de2c37feedcb76b",
+    "pages_run": 46830412651,
+    "pages_result": "success",
+    "public_confirmed_kst": "2026-12-02T16:10:54+09:00",
+    "verified": [
+      "공개 200, 실제 제목, canonical·BlogPosting",
+      "홈·교육과정 목록·RSS·사이트맵·내부 연관 링크",
+      "게시 시각 일치, 이미지 5장·alt 5개, 160·320px 대표 크기 바이트 확인",
+      "동일 CSS와 콘텐츠 기반 사전 모바일 337·449px, 가로 넘침 없음"
+    ],
+    "naver": {
+      "submission": "deferred",
+      "reason": "서치어드바이저 화면 접속 타임아웃으로 기존 요청 목록을 확인하지 못함.",
+      "index": "unverified"
+    }
+  }
 }
