@@ -19,7 +19,10 @@
     "matching_public_article": null,
     "https://groomingnote.co.kr/homecare/dog-bath-rinse-check/": "기존은 헹굼 완료 판단과 물이 덜 닿는 부위. 이번 글은 제품에 따라 마지막 헹굼 여부가 갈리는 읽기 기준.",
     "https://groomingnote.co.kr/homecare/dog-shampoo-dilution-label/": "샴푸 희석·사용 농도 중심. 이번 글은 컨디셔너의 적용 부위, 젖은 정도, 순서, 마지막 헹굼.",
-    "https://groomingnote.co.kr/homecare/dog-static-electricity-brushing-care/": "생활 속 털 마찰과 정전기 관리. 컨디셔너는 부수적으로만 언급."
+    "https://groomingnote.co.kr/homecare/dog-static-electricity-brushing-care/": "생활 속 털 마찰과 정전기 관리. 컨디셔너는 부수적으로만 언급.",
+    "rechecked_before_merge_kst": "2026-12-03T20:04:32+09:00",
+    "latest_public_rss_item": "https://groomingnote.co.kr/career/dog-grooming-entrustment-practice/",
+    "predecessor_pages_success": 46830412651
   },
   "images": {
     "breed": "아이리시 세터",
@@ -35,13 +38,34 @@
     ]
   },
   "publication": {
-    "status": "ready_for_release"
+    "status": "published",
+    "pr": 183,
+    "main_sha": "6bf5cbec238c0fff0ac211a6d27ae93fe915a97b",
+    "pages_run": 47092509741,
+    "pages_result": "success",
+    "public_confirmed_kst": "2026-12-03T20:07:00+09:00",
+    "interval_from_previous_public_seconds": 100566,
+    "verified": [
+      "HTTP 200·제목·canonical·BlogPosting·발행 메타 일치",
+      "홈과 애견미용정보의 목욕·위생 분류 카드 실제 노출",
+      "사이트맵·RSS에 각 1건 및 발행 시각 일치",
+      "이미지 원본 5장과 alt 5개, 대표 160·320px 검수 및 7개 이미지 파일 바이트 일치",
+      "공개 HTML 및 CSS 3개와 동일한 자료를 Chromium 337·449px에서 확인해 표·강조·이미지·링크 가로 넘침 없음",
+      "관련 글 내부 링크 4개 HTTP 200",
+      "본문 4,053자, 메인키워드 5회, 2열 5항목 표와 FAQ 4개"
+    ],
+    "naver": {
+      "submission": "deferred",
+      "reason": "공개 후 서치어드바이저 콘솔이 네이버 OAuth 인증 화면으로 이동해 그루밍노트 HTTPS 속성의 접근 및 기존 접수 대조가 불가능함.",
+      "index": "unverified"
+    }
   },
   "progress": {
-    "completed_before_release": 1,
+    "completed": 2,
     "total": 20,
-    "next_item_after_release": 16,
-    "next_topic_after_release": "푸들 클린풋과 둥근 발컷의 발가락 노출 및 관리 차이",
-    "next_slot_kst": "2026-12-08T20:00:00+09:00"
+    "next_item": 16,
+    "next_topic": "푸들 클린풋과 둥근 발컷의 발가락 노출 및 관리 차이",
+    "next_slot_kst": "2026-12-08T20:00:00+09:00",
+    "minimum_next_deployment_kst": "2026-12-03T21:07:00+09:00"
   }
 }
