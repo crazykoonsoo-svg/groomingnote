@@ -1,0 +1,47 @@
+{
+  "series": "그루밍노트 애견미용 20편",
+  "item": 6,
+  "keyword": "강아지 컨디셔너",
+  "title": "강아지 컨디셔너, 헹구는 제품과 그대로 두는 제품은 어떻게 구분할까?",
+  "url": "https://groomingnote.co.kr/homecare/dog-conditioner-rinse-or-leave-in/",
+  "stamp": "2026-12-03T20:04:05+09:00",
+  "sources_checked": "2026-12-03",
+  "sources": {
+    "https://earthbath.com/products/oatmeal-aloe-conditioner": "젖은 털, 샴푸를 헹군 뒤 사용하는 순서, 기다린 뒤 충분히 헹굼.",
+    "https://dogbydrlisa.com/products/leave-in-conditioner?variant=31169062436912": "해당 리브인 크림은 마른 털과 세정 뒤 축축한 털에 적용할 수 있고 헹굼을 요구하지 않음.",
+    "https://vcahospitals.com/resources/conditions-dog/skin-coat/get-your-pet-bathing-routine-down": "목욕 순서와 헹굼, 사용 제품에 따른 안내.",
+    "https://iodogs.com/products/silky-coating-conditioner": "샴푸 뒤 털과 피부에 사용하고 헹군 후 건조하는 두 번째 헹굼형 지침."
+  },
+  "duplicate_review": {
+    "main_before_release": "4c0f75c34de7b1d5b5088e307af4a39f6c043bae",
+    "latest_predecessor_url": "https://groomingnote.co.kr/career/dog-grooming-entrustment-practice/",
+    "predecessor_first_public_kst": "2026-12-02T16:10:54+09:00",
+    "matching_public_article": null,
+    "https://groomingnote.co.kr/homecare/dog-bath-rinse-check/": "기존은 헹굼 완료 판단과 물이 덜 닿는 부위. 이번 글은 제품에 따라 마지막 헹굼 여부가 갈리는 읽기 기준.",
+    "https://groomingnote.co.kr/homecare/dog-shampoo-dilution-label/": "샴푸 희석·사용 농도 중심. 이번 글은 컨디셔너의 적용 부위, 젖은 정도, 순서, 마지막 헹굼.",
+    "https://groomingnote.co.kr/homecare/dog-static-electricity-brushing-care/": "생활 속 털 마찰과 정전기 관리. 컨디셔너는 부수적으로만 언급."
+  },
+  "images": {
+    "breed": "아이리시 세터",
+    "scene": "라벨 확인, 등 털 헹굼, 사용 전 물기 확인, 말린 털 관찰",
+    "alt_count": 5,
+    "hero_review_sizes": [
+      160,
+      320
+    ],
+    "previous_breeds_compared": [
+      "티베탄 테리어",
+      "스탠더드 슈나우저"
+    ]
+  },
+  "publication": {
+    "status": "ready_for_release"
+  },
+  "progress": {
+    "completed_before_release": 1,
+    "total": 20,
+    "next_item_after_release": 16,
+    "next_topic_after_release": "푸들 클린풋과 둥근 발컷의 발가락 노출 및 관리 차이",
+    "next_slot_kst": "2026-12-08T20:00:00+09:00"
+  }
+}

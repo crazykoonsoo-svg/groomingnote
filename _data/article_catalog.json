@@ -1,5 +1,22 @@
 [
   {
+    "path": "/homecare/dog-conditioner-rinse-or-leave-in/",
+    "description": "강아지 컨디셔너를 바르기 전 헹굼 여부, 털의 상태, 적용 부위와 순서를 라벨에서 확인하세요. 헹굼형과 리브인 제품의 표시를 실제 제조사 안내로 비교했습니다.",
+    "category": "목욕",
+    "label": "애견미용정보",
+    "tags": "강아지 컨디셔너 헹굼형 리브인 린스 목욕 제품 사용법 라벨",
+    "recent": true,
+    "card_label": "목욕·위생 · 컨디셔너",
+    "title": "강아지 컨디셔너, 헹구는 제품과 그대로 두는 제품은 어떻게 구분할까?",
+    "section": "homecare",
+    "image": "/assets/images/posts/dog-conditioner-rinse-or-leave-in/hero.jpg",
+    "alt": "강아지 컨디셔너 문구 옆에 앉아 있는 붉은 털의 아이리시 세터",
+    "width": "1050",
+    "height": "1050",
+    "published_at": "2026-12-03T20:04:05+09:00",
+    "topic": "bathing"
+  },
+  {
     "path": "/career/dog-grooming-entrustment-practice/",
     "description": "애견미용위탁을 알아보는 고등학생과 보호자를 위해 실견 배정, 첫 담당 작업, 역할 교대, 강사 지도, 대체 실습을 같은 기준으로 비교하는 질문을 정리했습니다.",
     "category": "진로",
