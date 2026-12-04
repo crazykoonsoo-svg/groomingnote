@@ -1,0 +1,30 @@
+{
+  "project": "그루밍노트 색인 개선 가이드",
+  "date": "2026-12-04",
+  "group": "천호",
+  "canonical": "https://groomingnote.co.kr/academy-guide/cheonho-dog-grooming-academy-career-path/",
+  "base_sha": "fa88d34e08a83e522e0c3f04b3a0c7710bf1f7b9",
+  "published_time": "2026-11-10T10:54:37+09:00",
+  "modified_time": "2026-12-04T10:10:03+09:00",
+  "sources": {
+    "https://evaw-pet-grooming.co.kr/branches/cheonho/": "강동구 천호대로 1037 세우빌딩 10층, 천호역 5번 출구, 월~금·토요일 운영시간.",
+    "https://english.seoul.go.kr/wp-content/uploads/2025/09/route-map.pdf": "5·8호선 천호역, 8호선 암사·강동구청과 5호선 길동·고덕 연결.",
+    "https://mediahub.seoul.go.kr/archives/2020217": "강동역에서 5호선이 갈라지며 마천 방향의 다음 역은 둔촌동.",
+    "https://data.seoul.go.kr/dataVisual/gallery/galleryView.do?bbsCd=10005&ditcCd=WEB&seq=9ce8a7b3a659e7eabfb9796f5a7f3096&ver=1": "강동역 5호선 방화·하남·마천 방향 안내."
+  },
+  "old_urls": {
+    "https://groomingnote.co.kr/academy-guide/seongnae-dog-grooming-academy-classroom-visit/": "https://groomingnote.co.kr/academy-guide/cheonho-dog-grooming-academy-career-path/#from-seongnae",
+    "https://groomingnote.co.kr/academy-guide/amsa-dog-grooming-academy-late-arrival/": "https://groomingnote.co.kr/academy-guide/cheonho-dog-grooming-academy-career-path/#from-amsa",
+    "https://groomingnote.co.kr/academy-guide/dunchon-dog-grooming-academy-saturday-courses/": "https://groomingnote.co.kr/academy-guide/cheonho-dog-grooming-academy-career-path/#from-dunchon",
+    "https://groomingnote.co.kr/academy-guide/gildong-dog-grooming-academy-shift-makeup/": "https://groomingnote.co.kr/academy-guide/cheonho-dog-grooming-academy-career-path/#from-gildong",
+    "https://groomingnote.co.kr/academy-guide/godeok-dog-grooming-academy-certificate-fees/": "https://groomingnote.co.kr/academy-guide/cheonho-dog-grooming-academy-career-path/#from-godeok"
+  },
+  "before": {
+    "representative_and_sources_http": 200,
+    "source_count": 5
+  },
+  "publication": {
+    "status": "pending"
+  },
+  "search_review": "regional-naver-web-2026-12-04.md"
+}
