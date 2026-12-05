@@ -24,11 +24,11 @@
     "source_count": 5
   },
   "publication": {
-    "status": "merged_awaiting_deploy",
+    "status": "verified_live",
     "pr": 186,
     "main_sha": "40900a4f8a0327986e9d56efb493d805418ab1d9",
     "checked_at_kst": "2026-12-04T10:18:35+09:00",
-    "pages_run": null,
+    "pages_run": 47242624524,
     "reason": "공개 Pages 워크플로 목록과 GitHub Actions 조회에서 병합 커밋 실행이 생성되지 않았고 공개 대표 글의 이전 수정 시각이 응답했습니다. 서명인 권한이 있는 수동 실행 화면에 접근할 수 없었습니다. 배포 확인 기록만 반영한 새 push로 한 번 재확인합니다.",
     "repo_checks": [
       "카탈로그 220건",
@@ -36,7 +36,15 @@
       "통합 주소 5개별 canonical·이동 대상",
       "git diff --check"
     ],
-    "next": "천호 공개 검증 후 신림 5개 통합"
+    "next": "신림 5개 통합",
+    "deploy_sha": "a652d8713f884dd7f70595cf7ab74eb3234f1217",
+    "live_rechecked_at_kst": "2026-12-05T10:05:15+09:00",
+    "live_checks": [
+      "대표 및 이전 주소 5개 HTTP 200",
+      "이전 주소별 즉시 이동 및 수동 링크와 대응 앵커 5개",
+      "기존 발행 시각과 대표 canonical·수정 시각 확인",
+      "공개 홈·지역 목록·사이트맵·RSS에서 이전 주소 제외"
+    ]
   },
   "search_review": "regional-naver-web-2026-12-04.md",
   "naver": {
