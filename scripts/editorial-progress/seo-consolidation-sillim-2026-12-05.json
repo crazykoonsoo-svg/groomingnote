@@ -28,8 +28,24 @@
     "source_count": 5
   },
   "publication": {
-    "status": "prepared",
-    "next": "신림 공개 검증 후 일산 5개 통합"
+    "status": "verified_live",
+    "pr": 188,
+    "main_sha": "451dc0cb98dc78d0d895902e0bf3d7d1032d75d4",
+    "pages_run": 47459072298,
+    "pages_conclusion": "success",
+    "first_live_seen_at_kst": "2026-12-05T10:07:10+09:00",
+    "checks_finished_at_kst": "2026-12-05T10:07:21+09:00",
+    "live_urls": 224,
+    "old_urls": 5,
+    "rss_items": 20,
+    "checks": [
+      "대표 글 HTTP 200·제목·canonical·기존 발행 시각 보존",
+      "article:modified_time·BlogPosting dateModified·사이트맵 lastmod 일치",
+      "이전 주소 5개 HTTP 200·즉시 이동·수동 링크·대표 canonical·각 도착 ID",
+      "홈과 지역별 학원 목록의 대표 글·바로가기, 기존 주소 제외",
+      "기존 주소 사이트맵·RSS 제외, 배포 검사 통과"
+    ],
+    "next": "일산 5개 통합"
   },
   "search_review": "regional-naver-web-2026-12-05.md",
   "naver": {
