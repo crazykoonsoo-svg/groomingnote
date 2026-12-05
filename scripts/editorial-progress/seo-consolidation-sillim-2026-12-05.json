@@ -1,0 +1,39 @@
+{
+  "project": "그루밍노트 색인 개선 가이드",
+  "date": "2026-12-05",
+  "group": "신림",
+  "canonical": "https://groomingnote.co.kr/academy-guide/sillim-dog-grooming-academy-shift-practice/",
+  "base_sha": "a652d8713f884dd7f70595cf7ab74eb3234f1217",
+  "published_time": "2026-11-09T21:05:31+09:00",
+  "modified_time": "2026-12-05T10:05:15+09:00",
+  "sources": {
+    "https://evaw-pet-grooming.co.kr/branches/sillim/": "남부순환로 1630 2층, 신림역 1번 출구, 주중·토요일 수업 운영시간.",
+    "https://english.seoul.go.kr/wp-content/uploads/2025/09/route-map.pdf": "서울시 지하철 노선도에서 봉천·신림·신대방 2호선 구간과 신림선 환승 확인.",
+    "https://www.sillimlrt.com/kr/html/sub01/01010210.html": "서울대벤처타운역 기준 상행 샛강 방면, 하행 관악산 방면.",
+    "https://www.gwanak.go.kr/site/gwanak/12/11203010400002016051309.jsp": "난곡 주민센터 교통 안내의 우림시장·남강중고와 신림역 5번 출구 접근.",
+    "https://www.gwanak.go.kr/site/gwanak/12/11207010400002016051309.jsp": "미성동 주민센터 교통 안내의 문성로 출발지, 신림역·난곡 방면 연결. 변경될 수 있는 노선 번호는 본문에서 생략.",
+    "https://www.gwanak.go.kr/site/gwanak/12/11206010400002016051309.jsp": "대학동의 기준 지점은 신림로 111. 개인 출발지에서 역까지는 별도로 조회.",
+    "https://www.gwanak.go.kr/site/gwanak/12/11214010400002016051309.jsp": "신사동 주민센터·신사시장 일대와 신대방역 1번 출구 접근.",
+    "https://topis.seoul.go.kr/map/openBusMap.do": "승하차 정류장, 도로 양쪽 승차 방향과 해당 시간대 도착 확인용."
+  },
+  "old_urls": {
+    "https://groomingnote.co.kr/academy-guide/bongcheon-dog-grooming-academy-first-class/": "https://groomingnote.co.kr/academy-guide/sillim-dog-grooming-academy-shift-practice/#from-bongcheon",
+    "https://groomingnote.co.kr/academy-guide/nangok-dog-grooming-academy-weekly-wig-practice/": "https://groomingnote.co.kr/academy-guide/sillim-dog-grooming-academy-shift-practice/#from-nangok",
+    "https://groomingnote.co.kr/academy-guide/gwanak-miseong-dog-grooming-first-live-practice/": "https://groomingnote.co.kr/academy-guide/sillim-dog-grooming-academy-shift-practice/#from-miseong",
+    "https://groomingnote.co.kr/academy-guide/gwanak-daehak-dog-grooming-semester-vacation-plan/": "https://groomingnote.co.kr/academy-guide/sillim-dog-grooming-academy-shift-practice/#from-daehak",
+    "https://groomingnote.co.kr/academy-guide/gwanak-sinsa-dog-grooming-practice-portfolio/": "https://groomingnote.co.kr/academy-guide/sillim-dog-grooming-academy-shift-practice/#from-sinsa"
+  },
+  "before": {
+    "representative_and_sources_http": 200,
+    "source_count": 5
+  },
+  "publication": {
+    "status": "prepared",
+    "next": "신림 공개 검증 후 일산 5개 통합"
+  },
+  "search_review": "regional-naver-web-2026-12-05.md",
+  "naver": {
+    "state": "deferred",
+    "reason": "로그인 화면으로 이동해 HTTPS 속성과 기존 접수 확인 불가."
+  }
+}
