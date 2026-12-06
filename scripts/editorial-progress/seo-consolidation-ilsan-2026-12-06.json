@@ -12,7 +12,8 @@
     "https://www.goyang.go.kr/ilsegu/ilsegu01/ilsegu01_3/ilsegu01_3_2.jsp": "일산동구청 접근은 4번 출구, 중앙로 정류장의 98번 포함.",
     "https://www.goyang.go.kr/dong/dong01/dong01_5/dong01_5_11/dong01_5_11_tab7.jsp": "풍산동 행정복지센터 숲속마을1로 36 및 백마역 접근.",
     "https://www.goyang.go.kr/dong/dong01/dong01_5/dong01_5_6/dong01_5_6_tab7.jsp": "식사동 행정복지센터 위시티2로11번길 22-21 위치와 98번 정차 안내.",
-    "https://www.gbis.go.kr/": "정류소 번호·실시간 도착 및 방향 확인."
+    "https://www.gbis.go.kr/": "정류소 번호·실시간 도착 및 방향 확인.",
+    "https://www.gbis.go.kr/service/busInfo/metroBus.action?centerId=4128000000&cmd=searchMetroCenter&currentPage=&rowPerPage=": "고양시 인허가 노선에서 98번의 위시티1단지후문·양일초교↔킨텍스 구간 확인."
   },
   "old_urls": {
     "https://groomingnote.co.kr/academy-guide/juyeop-dog-grooming-level-three-first-correction/": "https://groomingnote.co.kr/academy-guide/ilsan-dog-grooming-academy-solo-salon-practice/#from-juyeop",
@@ -27,8 +28,24 @@
     "previous_group_live_recheck": "신림 5개, Pages 47459297184 성공"
   },
   "publication": {
-    "status": "prepared",
-    "next": "일산 공개 검증 후 부천·상동 4개 통합"
+    "status": "verified_live",
+    "pr": 190,
+    "main_sha": "50092bdaef3ede4f54b15a759579f9d53df26b0c",
+    "pages_run": 47591012341,
+    "pages_conclusion": "success",
+    "first_live_seen_at_kst": "2026-12-06T10:04:11+09:00",
+    "checks_finished_at_kst": "2026-12-06T10:04:28+09:00",
+    "live_sitemap_count": 219,
+    "old_url_count": 5,
+    "rss_item_count": 20,
+    "checks": [
+      "대표 글 HTTP 200·제목·canonical·기존 발행 시각 보존",
+      "메타·BlogPosting 수정 시각과 사이트맵 lastmod 일치",
+      "이전 주소 5개 HTTP 200·즉시 이동·수동 링크·대표 canonical과 도착 ID 확인",
+      "공개 홈·지역 목록·사이트맵·RSS 이전 주소 제외",
+      "카탈로그 210건, 색인 가능 URL 219건 검사와 Pages 배포 성공"
+    ],
+    "next": "부천·상동 4개 통합"
   },
   "search_review": "regional-naver-web-2026-12-06.md",
   "naver": {
