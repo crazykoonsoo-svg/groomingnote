@@ -28,8 +28,25 @@
     "previous_group_live_recheck": "일산 5개, Pages 47591197253 성공"
   },
   "publication": {
-    "status": "prepared",
-    "next": "부천·상동 공개 검증 후 인천 2개 통합"
+    "status": "verified_live",
+    "pr": 192,
+    "main_sha": "90e8f4659afe4dd04b2746699920b10bdda7a9a8",
+    "pages_run": 47726470739,
+    "pages_conclusion": "success",
+    "first_live_seen_at_kst": "2026-12-07T10:04:31+09:00",
+    "checks_finished_at_kst": "2026-12-07T10:04:38+09:00",
+    "live_sitemap_count": 215,
+    "old_url_count": 4,
+    "rss_item_count": 20,
+    "checks": [
+      "대표 및 이전 주소 4개 HTTP 200",
+      "각 이전 주소 즉시 이동 및 수동 링크·대표 canonical·도착 항목 확인",
+      "최초 발행일 보존 및 수정 메타·Article JSON-LD·사이트맵 lastmod 일치",
+      "공개 홈·지역 목록·사이트맵·RSS에서 이전 주소 제외",
+      "별도 상동점 글 HTTP 200·기존 canonical 및 사이트맵 보존",
+      "카탈로그 206건·색인 가능 URL 215건 검사"
+    ],
+    "next": "인천 2개 통합"
   },
   "search_review": "regional-naver-web-2026-12-07.md",
   "naver": {
