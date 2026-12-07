@@ -66,3 +66,25 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           timeout: 600000
+
+  indexnow:
+    needs: deploy
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Checkout deployment history
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Notify Naver of changed URLs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INDEXNOW_KEY: 6113c93774066c22cdc7916b27479b54
+          # The first submission covers the most recent content update only.
+          INDEXNOW_INITIAL_BASE: 4d3a05cd5113f4ebe89412457ca1defbfeeea03a
+        run: python3 scripts/submit_indexnow.py
