@@ -1,0 +1,39 @@
+{
+  "project": "그루밍노트 색인 개선 가이드",
+  "date": "2026-12-07",
+  "group": "부천·상동",
+  "base_sha": "4d3a05cd5113f4ebe89412457ca1defbfeeea03a",
+  "canonical": "https://groomingnote.co.kr/academy-guide/부천-애견미용학원/",
+  "published_time": "2026-10-02",
+  "modified_time": "2026-12-07T10:02:36+09:00",
+  "sources": {
+    "https://evaw-pet-grooming.co.kr/branches/bucheon/": "부일로 496, 1호선 부천역 5번 출구 약 296m, 월~금 및 토요일 수업시간. 기존 글의 월~목 표기를 갱신.",
+    "https://evaw-pet-grooming.co.kr/branches/sangdong/": "상동 544-1 7층, 7호선 상동역 4번 출구, 운영시간.",
+    "https://english.seoul.go.kr/service/movement/route-map/": "수도권 전철 노선도.",
+    "https://www.bucheon.go.kr/site/homepage/menu/viewMenu?menuid=148006006003001001": "7호선 부천종합운동장·신중동·부천시청·상동 역 순서.",
+    "https://www.bucheon.go.kr/site/homepage/menu/viewMenu?menuid=148006006003003002": "서해선 소사~대곡 구간과 부천종합운동장역 연결.",
+    "https://metro-map.net/ko/seoul/bucheon-yeok/": "부천역 1호선 인접 소사·중동역 보조 대조.",
+    "https://bucheon.go.kr/site/homepage/menu/viewMenu?menuid=148009009006": "송내역과 중동역의 1호선 및 송내역 북부 방면 버스 환승 정보.",
+    "https://www.gbis.go.kr/": "송내역 주변 정류장, 노선별 운행 방향과 도착 시각 조회."
+  },
+  "old_urls": {
+    "https://groomingnote.co.kr/academy-guide/bucheon-jungdong-dog-grooming-campus-commute/": "https://groomingnote.co.kr/academy-guide/%EB%B6%80%EC%B2%9C-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/#from-jungdong",
+    "https://groomingnote.co.kr/academy-guide/bucheon-sosa-dog-grooming-certificate-live-dog/": "https://groomingnote.co.kr/academy-guide/%EB%B6%80%EC%B2%9C-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/#from-sosa",
+    "https://groomingnote.co.kr/academy-guide/yeokgok-dog-grooming-evening-train-home/": "https://groomingnote.co.kr/academy-guide/%EB%B6%80%EC%B2%9C-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/#from-yeokgok",
+    "https://groomingnote.co.kr/academy-guide/songnae-dog-grooming-first-shears-combs/": "https://groomingnote.co.kr/academy-guide/%EB%B6%80%EC%B2%9C-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/#from-songnae"
+  },
+  "before": {
+    "representative_and_sources_http": 200,
+    "source_count": 4,
+    "previous_group_live_recheck": "일산 5개, Pages 47591197253 성공"
+  },
+  "publication": {
+    "status": "prepared",
+    "next": "부천·상동 공개 검증 후 인천 2개 통합"
+  },
+  "search_review": "regional-naver-web-2026-12-07.md",
+  "naver": {
+    "state": "deferred",
+    "reason": "로그인 화면으로 이동해 HTTPS 속성 및 이전 접수 확인 불가."
+  }
+}
