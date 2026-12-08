@@ -1,0 +1,36 @@
+{
+  "project": "그루밍노트 색인 개선 가이드",
+  "date": "2026-12-08",
+  "group": "인천",
+  "base_sha": "9c2987a890466a106e2db53e391033661195d1b7",
+  "canonical": "https://groomingnote.co.kr/academy-guide/incheon-dog-grooming-academy/",
+  "published_time": "2026-11-04",
+  "modified_time": "2026-12-08T10:03:13+09:00",
+  "sources": {
+    "https://evaw-pet-grooming.co.kr/branches/incheon/": "인하로 501 슈페리어빌딩 8층, 인천터미널역 2번 출구 약 364m, 공식 수업시간.",
+    "https://www.ictr.or.kr/main/subway/subwayStation.do?line_no=1&station_no=126": "인천터미널역 2번 출입구 주변의 롯데백화점.",
+    "https://www.ictr.or.kr/main/railway/guidance/distance.html": "부평의 수도권 1호선 환승과 간석오거리–인천시청–예술회관–인천터미널 순서.",
+    "https://www.ictr.or.kr/main/railway/guidance/timetable.jsp": "검단호수공원·송도달빛축제공원 방면 표기.",
+    "https://www.ictr.or.kr/main/railway/guidance/timetable1_se.jsp": "요일별 귀가편 확인.",
+    "https://biz.namdong.go.kr/dong/sub/location.jsp?dong=guwol3": "구월3동 행정복지센터의 예술회관역 접근.",
+    "https://english.seoul.go.kr/service/movement/route-map/": "수도권 전철 1호선 간석–동암–백운–부평 구간 대조."
+  },
+  "old_urls": {
+    "https://groomingnote.co.kr/academy-guide/guwol-dog-grooming-live-class-comparison/": "https://groomingnote.co.kr/academy-guide/incheon-dog-grooming-academy/#from-guwol",
+    "https://groomingnote.co.kr/academy-guide/ganseok-dog-grooming-incheon-commute/": "https://groomingnote.co.kr/academy-guide/incheon-dog-grooming-academy/#from-ganseok"
+  },
+  "before": {
+    "representative_and_sources_http": 200,
+    "source_count": 2,
+    "previous_group_live_recheck": "부천 4개 이동과 목록 제외 정상. 대표 글의 통합 후 갱신 내용과 인천 글의 기존 실습 예시 유지."
+  },
+  "publication": {
+    "status": "prepared",
+    "next": "인천 공개 검증 후 대전 2개 통합"
+  },
+  "search_review": "regional-naver-web-2026-12-08.md",
+  "naver": {
+    "state": "deferred",
+    "reason": "로그인 화면으로 이동해 HTTPS 속성과 기존 접수 확인 불가."
+  }
+}
