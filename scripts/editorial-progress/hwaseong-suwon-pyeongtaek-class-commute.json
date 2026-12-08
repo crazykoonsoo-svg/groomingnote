@@ -1,9 +1,9 @@
 {
-  "title": "화성애견미용학원, 봉담에서 출발하는 날과 향남에서 퇴근하는 날 어디로 다닐까?",
+  "title": "화성애견미용학원, 봉담·향남에서 수원점과 평택점은 어떻게 비교할까?",
   "url": "https://groomingnote.co.kr/academy-guide/hwaseong-suwon-pyeongtaek-class-commute/",
   "slug": "hwaseong-suwon-pyeongtaek-class-commute",
   "stamp": "2026-11-16T12:45:18+09:00",
-  "description": "화성애견미용학원을 찾는 분을 위해 이바우펫 수원점과 평택점의 주소와 교육과정을 비교합니다. 봉담의 집, 향남의 직장에서 출발해 실습 시작부터 귀가까지 맞춰 보는 방법을 확인하세요.",
+  "description": "화성애견미용학원을 찾는 직장인을 위해 봉담 출발과 향남 퇴근 후 통학을 나눠 비교합니다. 이바우펫 수원점·평택점의 주소, 수업 참여시간, 실견 배정과 귀가 계획을 확인하세요.",
   "keyword": "화성애견미용학원",
   "sources": {
     "https://evaw-pet-grooming.co.kr/branches/": "전국 실제 지점 목록",
@@ -24,10 +24,18 @@
     "Landscape 3:2 candid photographic still life at dusk: a person in a dark coat seen only from waist down at a home doorway taking off a shoulder bag with comb pouch after class, keys in hand, soft warm indoor light, no readable text."
   ],
   "alt": [
-    "남색 배경의 검정·갈색 프라하 래터와 왼쪽의 화성애견미용학원 문구",
-    "현관에서 도구 가방과 시계 옆 교통카드를 집는 손",
-    "두 곳이 표시된 종이 지도를 펼쳐 출발 동선을 살펴보는 손",
-    "미용 연습용 견체의 옆구리 털을 빗으로 정돈하는 모습",
-    "불이 켜진 현관에 돌아와 미용 도구 가방을 내려놓는 모습"
+    "남색 배경의 검정·갈색 강아지와 화성 애견미용학원 문구",
+    "현관 선반의 가방과 손목시계 옆에서 교통카드를 집는 손",
+    "빨간 엑스와 파란 원이 표시된 종이 지도를 펼쳐 비교하는 손",
+    "미용 연습용 견체의 옆구리 털을 콤으로 정돈하는 손",
+    "저녁에 현관으로 돌아와 노트와 빗이 담긴 천 가방을 내려놓는 모습"
+  ],
+  "updated_at": "2026-12-08T17:40:18+09:00",
+  "revision_notes": [
+    "평일 향남 출발·토요일 봉담 출발의 비교 기준 유지",
+    "시간 배분·통학비 가정 예시와 FAQ 추가",
+    "본문 CTA 2개를 이바우펫 메인으로 연결",
+    "기존 이미지 5장 유지, 대체텍스트를 실제 이미지에 맞춤",
+    "최초 발행일 보존"
   ]
 }
