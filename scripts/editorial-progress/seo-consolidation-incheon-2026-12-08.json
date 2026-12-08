@@ -25,12 +25,39 @@
     "previous_group_live_recheck": "부천 4개 이동과 목록 제외 정상. 대표 글의 통합 후 갱신 내용과 인천 글의 기존 실습 예시 유지."
   },
   "publication": {
-    "status": "prepared",
-    "next": "인천 공개 검증 후 대전 2개 통합"
+    "status": "verified_live",
+    "pr": 198,
+    "main_sha": "ee8636ad65bfaf46f7cd0ece0e9ee0d57632160a",
+    "pages_run": 47959336038,
+    "pages_deploy_conclusion": "success",
+    "first_live_seen_at_kst": "2026-12-08T10:05:09+09:00",
+    "checks_finished_at_kst": "2026-12-08T10:05:15+09:00",
+    "live_sitemap_count": 213,
+    "old_url_count": 2,
+    "rss_item_count": 20,
+    "checks": [
+      "대표 및 이전 주소 2개 HTTP 200",
+      "이전 주소 즉시 이동·수동 링크·대표 canonical·도착 항목",
+      "최초 발행일 보존, 메타 및 BlogPosting 수정 시각·사이트맵 lastmod 일치",
+      "공개 홈·지역 목록·사이트맵·RSS에서 이전 주소 제외",
+      "카탈로그 204건·색인 가능 URL 213건, 기존 실습 예시 보존"
+    ],
+    "next": "대전 2개 통합 전에 배포와 연동된 IndexNow의 이전 주소 제출 방지 확인"
   },
   "search_review": "regional-naver-web-2026-12-08.md",
   "naver": {
     "state": "deferred",
-    "reason": "로그인 화면으로 이동해 HTTPS 속성과 기존 접수 확인 불가."
+    "reason": "로그인 화면으로 이동해 HTTPS 속성과 기존 접수 확인 불가.",
+    "automatic_indexnow": {
+      "job_id": 147117885799,
+      "http_status": 200,
+      "urls": [
+        "https://groomingnote.co.kr/academy-guide/",
+        "https://groomingnote.co.kr/academy-guide/ganseok-dog-grooming-incheon-commute/",
+        "https://groomingnote.co.kr/academy-guide/guwol-dog-grooming-live-class-comparison/",
+        "https://groomingnote.co.kr/academy-guide/incheon-dog-grooming-academy/"
+      ],
+      "note": "기존 Pages 연동 기능이 사이트맵에서 빠진 구월동·간석동까지 함께 알림. 서치어드바이저에서 직접 제출하거나 색인을 확인한 결과가 아님."
+    }
   }
 }
