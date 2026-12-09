@@ -1,0 +1,16 @@
+{
+  "project": "그루밍노트 색인 개선 가이드",
+  "date": "2026-12-09",
+  "group": "대전",
+  "canonical": "https://groomingnote.co.kr/academy-guide/%EB%8C%80%EC%A0%84-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/",
+  "modified_time_provisional": "2026-12-09T09:59:50+09:00",
+  "published_time": "2026-10-02",
+  "old_urls": {
+    "https://groomingnote.co.kr/academy-guide/yuseong-dog-grooming-academy-evening-attendance/": "https://groomingnote.co.kr/academy-guide/%EB%8C%80%EC%A0%84-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/#from-yuseong",
+    "https://groomingnote.co.kr/academy-guide/daejeon-seogu-dog-grooming-academy-feedback/": "https://groomingnote.co.kr/academy-guide/%EB%8C%80%EC%A0%84-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/#from-daejeon-seogu"
+  },
+  "source": "https://evaw-pet-grooming.co.kr/branches/daejeon/",
+  "status": "draft_unpublished",
+  "blocker": "기존 Pages 배포의 IndexNow changed_urls가 사이트맵에서 제거된 이전 주소도 전송한다. 사용자가 이전 주소 수집 요청을 금지했으므로 배포 전에 기존 자동 알림과 충돌하지 않는 해결 필요. 이 초안은 공용 자동화 설정을 변경하지 않음.",
+  "next": "수집 요청 방지 방법 확인 후 수정 시각 갱신, 최신 main 반영, 검사 및 Pages 공개 검증."
+}
