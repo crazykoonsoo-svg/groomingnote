@@ -3,14 +3,24 @@
   "date": "2026-12-09",
   "group": "대전",
   "canonical": "https://groomingnote.co.kr/academy-guide/%EB%8C%80%EC%A0%84-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/",
-  "modified_time_provisional": "2026-12-10T09:59:08+09:00",
+  "modified_time_provisional": "2026-12-10T10:02:28+09:00",
   "published_time": "2026-10-02",
   "old_urls": {
     "https://groomingnote.co.kr/academy-guide/yuseong-dog-grooming-academy-evening-attendance/": "https://groomingnote.co.kr/academy-guide/%EB%8C%80%EC%A0%84-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/#from-yuseong",
     "https://groomingnote.co.kr/academy-guide/daejeon-seogu-dog-grooming-academy-feedback/": "https://groomingnote.co.kr/academy-guide/%EB%8C%80%EC%A0%84-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/#from-daejeon-seogu"
   },
   "source": "https://evaw-pet-grooming.co.kr/branches/daejeon/",
-  "status": "draft_unpublished",
+  "status": "published_partial_verification",
   "blocker": "대전 통합 두 이전 주소만 기존 IndexNow 전송 목록에서 제외하도록 조정. 배포 결과 검증 필요.",
-  "next": "최신 main·검사 및 Pages 공개 검증, IndexNow 작업 로그 확인."
+  "next": "유성 기존 주소 canonical 및 이동, 목록·RSS·사이트맵에서 두 주소의 제외를 재검증. 네이버 속성 및 접수 여부 확인. Naver 웹문서 실제 응답 비교와 나머지 검증 기록.",
+  "publication": {
+    "pr": 201,
+    "sha": "3e832fe8624ebfb4ce9ec1a151f37638cd5baf8f",
+    "pages_run": 48444568313,
+    "pages": "success",
+    "observed_kst": "2026-12-10T10:01:56+09:00",
+    "observed": "대표 본문 양쪽 앵커, 두 이전 주소 HTTP 200 및 각 도착 앵커, 홈·RSS·사이트맵 HTTP 200과 유성 이전 주소 미포함. 대전 서구 canonical·즉시 이동 확인. 유성 canonical 재확인 시간초과.",
+    "indexnow": "HTTP 200, 대전 대표와 지역 목록 2건. 이전 주소 2개 제외 확인. 색인 여부 미확인."
+  },
+  "source_rechecked": "2026-12-10 공식 대전점 월~금 11:00~21:30, 토요일 11:00~15:00. 기존 월~목 및 금요일 특강 문구 정정."
 }
