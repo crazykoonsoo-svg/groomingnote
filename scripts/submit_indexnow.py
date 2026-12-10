@@ -67,6 +67,9 @@ def changed_urls(base):
         "/academy-guide/yuseong-dog-grooming-academy-evening-attendance/",
         "/academy-guide/daejeon-seogu-dog-grooming-academy-feedback/",
     }
+    # The representative was notified by the immediately preceding deployment.
+    if base == "3e832fe8624ebfb4ce9ec1a151f37638cd5baf8f":
+        retired_daejeon_paths.add("/academy-guide/%EB%8C%80%EC%A0%84-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/")
     return [HOST + path for path in sorted(paths - retired_daejeon_paths)]
 
 
