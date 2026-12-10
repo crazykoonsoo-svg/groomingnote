@@ -62,7 +62,12 @@ def changed_urls(base):
         page = f"{relative}index.html" if path.endswith("/") else relative
         if before[path] != after[path] or page in changed_files:
             paths.add(path)
-    return [HOST + path for path in sorted(paths)]
+    # These consolidated pages must not be resubmitted during the Daejeon migration.
+    retired_daejeon_paths = {
+        "/academy-guide/yuseong-dog-grooming-academy-evening-attendance/",
+        "/academy-guide/daejeon-seogu-dog-grooming-academy-feedback/",
+    }
+    return [HOST + path for path in sorted(paths - retired_daejeon_paths)]
 
 
 def confirm_public_key(location, key):
