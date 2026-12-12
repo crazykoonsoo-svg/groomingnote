@@ -73,6 +73,9 @@ def changed_urls(base):
     # This update is awaiting a check of prior Search Advisor submissions.
     if base == "4d4ad4edfd952cb6d80b350e0f9bcf5295696f8c":
         retired_daejeon_paths.add("/academy-guide/gangnam-dog-grooming-academy-class-visit/")
+    # Existing Search Advisor submissions for the Jongno update are unconfirmed.
+    if base == "6a3f1b00ad3c074495e281eecd97b0b4444d3ac3":
+        retired_daejeon_paths.add("/academy-guide/jongno-dog-grooming-academy-cost-breakdown/")
     return [HOST + path for path in sorted(paths - retired_daejeon_paths)]
 
 
