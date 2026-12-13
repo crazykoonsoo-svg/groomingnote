@@ -76,6 +76,9 @@ def changed_urls(base):
     # Existing Search Advisor submissions for the Jongno update are unconfirmed.
     if base == "6a3f1b00ad3c074495e281eecd97b0b4444d3ac3":
         retired_daejeon_paths.add("/academy-guide/jongno-dog-grooming-academy-cost-breakdown/")
+    # The Bundang page has an unverified prior submission history.
+    if base == "61204bbda3e905b982761fce98dac35b54045f89":
+        retired_daejeon_paths.add("/academy-guide/bundang-dog-grooming-academy-live-dog-training/")
     return [HOST + path for path in sorted(paths - retired_daejeon_paths)]
 
 
