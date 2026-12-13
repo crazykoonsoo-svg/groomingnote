@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-13",
+  "scope": "기존 분당 대표 글 보강",
+  "url": "https://groomingnote.co.kr/academy-guide/bundang-dog-grooming-academy-live-dog-training/",
+  "source": "https://evaw-pet-grooming.co.kr/branches/bundang/",
+  "source_checked_kst": "2026-12-13",
+  "verified_facts": "수내역 3번 출구 정자동 방향, 성남시 분당구 백현로101번길 13 5층, 평일 11:00~21:30 토요일 11:00~15:00",
+  "changes": "제목과 첫 문단에 수내역 및 위치를 반영하고 대표 이미지를 설명용으로 구분. 최초 발행 시각 및 canonical 유지.",
+  "modified_time": "2026-12-13T09:58:00+09:00",
+  "naver": "기존 접수 이력을 확인하지 못한 상태에서는 중복 수집 요청을 하지 않음.",
+  "base_sha": "61204bbda3e905b982761fce98dac35b54045f89",
+  "status": "배포 전 검수; 실제 배포와 공개 검증은 PR에 기록"
+}
