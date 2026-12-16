@@ -79,6 +79,9 @@ def changed_urls(base):
     # The Bundang page has an unverified prior submission history.
     if base == "61204bbda3e905b982761fce98dac35b54045f89":
         retired_daejeon_paths.add("/academy-guide/bundang-dog-grooming-academy-live-dog-training/")
+    # Existing submission history is unverified for this deployment.
+    if base == "db5f06dd536359b539ee9dee7dc093cc610e2f09":
+        retired_daejeon_paths.add("/academy-guide/banwoldang-dog-grooming-academy-live-practice/")
     return [HOST + path for path in sorted(paths - retired_daejeon_paths)]
 
 
