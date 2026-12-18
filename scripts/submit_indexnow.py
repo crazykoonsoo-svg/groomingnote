@@ -85,6 +85,9 @@ def changed_urls(base):
     # Existing submission history is unverified for this deployment.
     if base == "47b5dd655a92bed7c26d4f330a21ae3e94e02078":
         retired_daejeon_paths.add("/academy-guide/uijeongbu-dog-grooming-academy-first-month/")
+    # Existing Search Advisor submission history for this page is unverified.
+    if base == "24d3d994c7518fa80c0885f99aed7626b25cdd8e":
+        retired_daejeon_paths.add("/academy-guide/paju-dog-grooming-academy-ilsan-return/")
     return [HOST + path for path in sorted(paths - retired_daejeon_paths)]
 
 

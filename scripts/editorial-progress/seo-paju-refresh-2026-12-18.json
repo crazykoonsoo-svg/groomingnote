@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-18",
+  "scope": "파주 운정 출발 일산점 기존 안내 보강",
+  "url": "https://groomingnote.co.kr/academy-guide/paju-dog-grooming-academy-ilsan-return/",
+  "sources": [
+    "https://evaw-pet-grooming.co.kr/branches/ilsan/",
+    "https://cppr.koti.re.kr/site/railwyDetail?railwyId=RID241201000022",
+    "https://www.gbis.go.kr/service/guide/guide6.action?cmd=gbis"
+  ],
+  "source_checked": "2026-12-18",
+  "change": "운정중앙 GTX-A 대곡역 포함 확인, 경기버스정보 연결 및 예상 도착시간 안내, 설명용 표지와 근거 표시",
+  "modified_time": "2026-12-18T10:01:25+09:00",
+  "first_published": "2026-11-10T18:08:56+09:00",
+  "base": "24d3d994c7518fa80c0885f99aed7626b25cdd8e",
+  "naver": "기존 접수 이력 미확인. 수집 제출 보류",
+  "status": "배포·공개 검증은 PR 기록 참조"
+}
