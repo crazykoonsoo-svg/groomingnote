@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-19",
+  "scope": "아산 출발 천안점 기존 안내 보강",
+  "url": "https://groomingnote.co.kr/academy-guide/asan-dog-grooming-academy-commute-plan/",
+  "sources": [
+    "https://evaw-pet-grooming.co.kr/branches/cheonan/",
+    "https://www.asan.go.kr/main/cms/?no=160"
+  ],
+  "source_checked": "2026-12-19",
+  "change": "천안터미널 인근 도보와 출발지·귀가 확인, 아산시 버스정보 링크, 설명용 표지",
+  "modified_time": "2026-12-19T10:02:00+09:00",
+  "first_published": "2026-11-06",
+  "base": "dee633948984ae506a5e95d96a1eab3d7d34a941",
+  "naver": "기존 접수 이력 미확인. 수집 제출 보류",
+  "status": "배포·공개 검증은 PR 기록 참조"
+}
