@@ -91,6 +91,10 @@ def changed_urls(base):
     # Existing submission history for the Asan page is unverified.
     if base == "dee633948984ae506a5e95d96a1eab3d7d34a941":
         retired_daejeon_paths.add("/academy-guide/asan-dog-grooming-academy-commute-plan/")
+    # Existing Search Advisor submissions for the Dangjin page are unverified.
+    if base == "f40160e5433b0c0f2cec22fd23a5080fb24b0b6f":
+        retired_daeon = "/academy-guide/dangjin-dog-grooming-academy-total-cost/"
+        retired_daejeon_paths.add(retired_daeon)
     return [HOST + path for path in sorted(paths - retired_daejeon_paths)]
 
 
