@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-20",
+  "scope": "당진 출발 천안점 통학 안내 보강",
+  "url": "https://groomingnote.co.kr/academy-guide/dangjin-dog-grooming-academy-total-cost/",
+  "sources": [
+    "https://evaw-pet-grooming.co.kr/branches/cheonan/",
+    "https://www.dangjin.go.kr/kor/sub05_05_03_02.do"
+  ],
+  "source_checked": "2026-12-20",
+  "modified_time": "2026-12-20T10:01:23+09:00",
+  "base": "f40160e5433b0c0f2cec22fd23a5080fb24b0b6f",
+  "naver": "접수 이력 미확인, 수집 제출 보류",
+  "status": "배포 검증은 PR 기록 참조"
+}
