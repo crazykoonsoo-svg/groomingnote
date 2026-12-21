@@ -95,6 +95,9 @@ def changed_urls(base):
     if base == "f40160e5433b0c0f2cec22fd23a5080fb24b0b6f":
         retired_daeon = "/academy-guide/dangjin-dog-grooming-academy-total-cost/"
         retired_daejeon_paths.add(retired_daeon)
+    # Existing submission history for Gongju is unverified.
+    if base == "4de13dabbc1d6e6f9bf28e60c84419a4d7ec0498":
+        retired_daejeon_paths.add("/academy-guide/gongju-dog-grooming-academy-weekend-study/")
     return [HOST + path for path in sorted(paths - retired_daejeon_paths)]
 
 
