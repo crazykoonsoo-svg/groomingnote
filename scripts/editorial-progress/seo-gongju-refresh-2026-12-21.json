@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-21",
+  "scope": "공주 출발 대전점 기존 안내 보강",
+  "url": "https://groomingnote.co.kr/academy-guide/gongju-dog-grooming-academy-weekend-study/",
+  "sources": [
+    "https://evaw-pet-grooming.co.kr/branches/daejeon/",
+    "https://tour.gongju.go.kr/thumbnail/dwld/tour/tourmap.pdf"
+  ],
+  "source_checked": "2026-12-21",
+  "modified_time": "2026-12-21T09:59:39+09:00",
+  "base": "4de13dabbc1d6e6f9bf28e60c84419a4d7ec0498",
+  "naver": "기존 접수 이력 미확인, 수집 제출 보류",
+  "status": "배포 검증은 PR 기록 참조"
+}
