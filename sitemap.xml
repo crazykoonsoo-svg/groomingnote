@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://groomingnote.co.kr/</loc><lastmod>2026-12-08T17:54:37+09:00</lastmod><priority>1.0</priority></url>
+  <url><loc>https://groomingnote.co.kr/</loc><lastmod>2026-12-22</lastmod><priority>1.0</priority></url>
   <url><loc>https://groomingnote.co.kr/about/</loc><lastmod>2026-09-30</lastmod><priority>0.5</priority></url>
   <url><loc>https://groomingnote.co.kr/academy-guide/</loc><lastmod>2026-12-08T17:54:37+09:00</lastmod><priority>0.8</priority></url>
   <url><loc>https://groomingnote.co.kr/academy-guide/%EA%B4%91%EC%A3%BC-%EC%95%A0%EA%B2%AC%EB%AF%B8%EC%9A%A9%ED%95%99%EC%9B%90/</loc><lastmod>2026-11-19T12:14:55+09:00</lastmod><priority>0.7</priority><image:image><image:loc>https://groomingnote.co.kr/assets/images/posts/gwangju-academy/hero.jpg</image:loc></image:image></url>
@@ -19,7 +19,7 @@
   <url><loc>https://groomingnote.co.kr/career/dog-grooming-shop-startup/</loc><lastmod>2026-09-30</lastmod><priority>0.7</priority><image:image><image:loc>https://groomingnote.co.kr/assets/images/posts/dog-grooming-shop-startup/dog-grooming-shop-startup-hero-title-card.jpg</image:loc></image:image></url>
   <url><loc>https://groomingnote.co.kr/career/how-to-become-dog-groomer/</loc><lastmod>2026-10-08T17:44:27+09:00</lastmod><priority>0.7</priority><image:image><image:loc>https://groomingnote.co.kr/assets/images/posts/how-to-become-dog-groomer/how-to-become-dog-groomer-hero-title-card.jpg</image:loc></image:image></url>
   <url><loc>https://groomingnote.co.kr/career/how-to-choose-dog-grooming-academy/</loc><lastmod>2026-10-01</lastmod><priority>0.7</priority><image:image><image:loc>https://groomingnote.co.kr/assets/images/posts/how-to-choose-dog-grooming-academy/how-to-choose-dog-grooming-academy-hero-title-card.jpg</image:loc></image:image></url>
-  <url><loc>https://groomingnote.co.kr/career/</loc><lastmod>2026-11-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://groomingnote.co.kr/career/</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority></url>
   <url><loc>https://groomingnote.co.kr/homecare/dog-coat-drying/</loc><lastmod>2026-10-13</lastmod><priority>0.7</priority><image:image><image:loc>https://groomingnote.co.kr/assets/images/posts/dog-coat-drying/dog-coat-drying-hero.jpg</image:loc></image:image></url>
   <url><loc>https://groomingnote.co.kr/homecare/dog-ear-cleaning/</loc><lastmod>2026-11-25T15:52:18+09:00</lastmod><priority>0.7</priority><image:image><image:loc>https://groomingnote.co.kr/assets/images/posts/dog-ear-cleaning/dog-ear-cleaning-hero.jpg</image:loc></image:image></url>
   <url><loc>https://groomingnote.co.kr/homecare/dog-grooming-frequency/</loc><lastmod>2026-10-13</lastmod><priority>0.7</priority><image:image><image:loc>https://groomingnote.co.kr/assets/images/posts/dog-grooming-frequency/dog-grooming-frequency-hero-title-card.jpg</image:loc></image:image></url>
@@ -213,4 +213,5 @@
   <url><loc>https://groomingnote.co.kr/career/dog-grooming-entrustment-practice/</loc><lastmod>2026-12-04T10:01:23+09:00</lastmod><priority>0.7</priority><image:image><image:loc>https://groomingnote.co.kr/assets/images/posts/dog-grooming-entrustment-practice/hero.jpg</image:loc></image:image></url>
   <url><loc>https://groomingnote.co.kr/homecare/dog-conditioner-rinse-or-leave-in/</loc><lastmod>2026-12-07T12:37:57+09:00</lastmod><priority>0.7</priority><image:image><image:loc>https://groomingnote.co.kr/assets/images/posts/dog-conditioner-rinse-or-leave-in/hero.jpg</image:loc></image:image></url>
   <url><loc>https://groomingnote.co.kr/academy-guide/guro-dog-grooming-academy-starting-station/</loc><lastmod>2026-12-08T17:54:37+09:00</lastmod><priority>0.7</priority><image:image><image:loc>https://groomingnote.co.kr/assets/images/posts/guro-dog-grooming-academy-starting-station/hero.webp</image:loc></image:image></url>
+  <url><loc>https://groomingnote.co.kr/career/dog-grooming-government-support-course-comparison/</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority><image:image><image:loc>https://groomingnote.co.kr/assets/images/posts/dog-grooming-government-support-course-comparison/hero.jpg</image:loc></image:image></url>
 </urlset>
