@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-24",
+  "scope": "시흥 출발 부천·상동점 기존 안내 보강",
+  "url": "https://groomingnote.co.kr/academy-guide/siheung-dog-grooming-academy-commute-comparison/",
+  "sources": [
+    "https://evaw-pet-grooming.co.kr/branches/bucheon/",
+    "https://evaw-pet-grooming.co.kr/branches/sangdong/",
+    "https://www.gbis.go.kr/gbis2014/schBus.action"
+  ],
+  "source_checked": "2026-12-24",
+  "modified_time": "2026-12-24T10:06:25+09:00",
+  "base": "548ab4ac8e98c1320e863aeca33b1f193895adb0",
+  "naver": "접수 이력 미확인, 수집 제출 보류",
+  "status": "배포 검증은 PR 기록 참조"
+}
