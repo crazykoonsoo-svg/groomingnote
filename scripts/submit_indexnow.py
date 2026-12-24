@@ -104,6 +104,9 @@ def changed_urls(base):
     # Existing submission history for Gyeryong is unverified.
     if base == "502a3cd7d5fd656bfa23a39abb740937d0ac2927":
         retired_daejeon_paths.add("/academy-guide/gyeryong-dog-grooming-academy-exam-plan/")
+    # Existing submission history for Siheung is unverified.
+    if base == "548ab4ac8e98c1320e863aeca33b1f193895adb0":
+        retired_daejeon_paths.add("/academy-guide/siheung-dog-grooming-academy-commute-comparison/")
     return [HOST + path for path in sorted(paths - retired_daejeon_paths)]
 
 
