@@ -1,0 +1,83 @@
+{
+  "series": "그루밍노트 애견미용 20편",
+  "item": 16,
+  "title": "푸들 클린풋과 둥근 발컷, 발가락이 보이는 정도는 어떻게 다를까?",
+  "keyword": "푸들 클린풋",
+  "url": "https://groomingnote.co.kr/breeds/poodle-clean-feet-vs-round-feet/",
+  "stamp": "2026-12-08T20:09:40+09:00",
+  "sources_checked": "2026-12-08",
+  "sources": {
+    "https://images.akc.org/pdf/breeds/standards/Poodle.pdf#page=2": "전람회 푸들 클립에서 발을 짧게 정리하고 완전히 드러내는 기준. 반려견 발컷의 길이 기준으로 적용하지 않음.",
+    "https://andis-com.azurewebsites.net/GroomerEducation/VideoDetail?EduItemID=144": "미용 교육자 Tammy Siert가 보여 주는 푸들 발의 짧은 정돈과 다리 털 경계.",
+    "https://andis.com/GroomerEducation/VideoDetail?EduItemID=143": "미용 교육자 Shannon Tupes의 비숑 둥근 발 예. 발끝을 감싸는 털 모양을 설명하는 근거.",
+    "https://www.akc.org/expert-advice/health/clean-dog-paws/": "산책 후 패드와 발가락 사이에 남은 오염을 확인하고 세정 후 충분히 건조.",
+    "https://vcahospitals.com/resources/lifestyle-dog/hazards-safety/dog-be-careful-with-ice-melt": "제설제 접촉 뒤 미지근한 물 등으로 발에 묻은 물질을 제거하는 겨울 산책 관리.",
+    "https://vcahospitals.com/know-your-pet/first-aid-for-torn-or-injured-foot-pads-in-dogs": "발을 들거나 절뚝이는 변화와 패드 손상 시 진료가 필요한 근거."
+  },
+  "body_characters": 4167,
+  "keyword_occurrences": 6,
+  "images": {
+    "breed": "은회색 미니어처 푸들",
+    "type": "설명용 생성 이미지",
+    "alt": [
+      "푸들 클린풋·둥근 발컷 문구 오른쪽에 앉은 은회색 미니어처 푸들",
+      "짧게 깎은 발등과 발가락 윤곽이 드러난 푸들의 두 앞발",
+      "곱슬 털이 발등을 감싸 둥글게 정리된 푸들의 두 앞발",
+      "현관 수건 위에 선 푸들의 앞발과 수건 끝을 들어 올리는 손",
+      "서 있는 푸들의 발과 다리 옆선을 낮은 높이에서 휴대전화로 찍는 장면"
+    ],
+    "hero_review_sizes": [
+      160,
+      320
+    ],
+    "comparison": "직전 아이리시 세터 컨디셔너와 티베탄 테리어 눈길 편, 당일 구로 안내 시베리안 허스키 사진과 달리 발 윤곽 중심. 기존 회색 토이푸들 표지는 손과 간식을 넣은 접촉 장면이며, 이번 표지는 강아지 한 마리와 발 윤곽을 담은 단독 장면."
+  },
+  "duplicate_review": {
+    "base_main": "a5aa8dcfc93d995a0abb90d1822116e2063e7a03",
+    "matching_article": null,
+    "https://groomingnote.co.kr/breeds/toy-poodle-grooming/": "토이푸들의 발과 얼굴 접촉 적응이 주제. 발바닥·둥근 발·드러나는 발 종류를 간단히 언급하는 문단은 정면·옆면 비교, 클린풋 경계, 두 스타일 세정·건조 범위까지 다루지 않음.",
+    "https://groomingnote.co.kr/breeds/poodle-grooming/": "푸들 전신 미용 스타일과 미용 주기.",
+    "https://groomingnote.co.kr/homecare/dog-paw-hair-trimming/": "발바닥과 패드 주변 털의 정돈 범위 중심.",
+    "https://groomingnote.co.kr/homecare/dog-paw-cleaning-after-walk/": "오염별 헹굼, 접촉 연습과 발가락 사이 건조 중심.",
+    "https://groomingnote.co.kr/homecare/dog-snowballs-on-paw-fur/": "눈길에서 털에 붙은 눈덩이 제거와 건조 중심.",
+    "public_checks": [
+      "2026-12-08 공개 홈, 사이트맵, RSS에 앞선 눈덩이·컨디셔너 편이 노출되며 두 URL 모두 HTTP 200 및 제목·canonical 확인.",
+      "RSS 첫 항목은 구로역·구로디지털단지역 출발 가이드. 12월 8일 17:54:37 KST 메타는 발행 표기이며, 이 실행의 관측 시각보다 앞선 실제 첫 확인 시각은 기록에서 찾지 못함.",
+      "푸들 초안 예정 URL HTTP 404, 사이트맵·RSS·카탈로그에 동일 질문의 전용 글 없음."
+    ]
+  },
+  "publication": {
+    "status": "draft_deferred",
+    "reason": "같은 KST 날짜에 그루밍노트 신규 구로 지역 안내 글이 먼저 공개되어 하루 한 편 기준으로 이 슬롯에서 발행 보류.",
+    "last_new_url": "https://groomingnote.co.kr/academy-guide/guro-dog-grooming-academy-starting-station/",
+    "last_new_post_metadata_kst": "2026-12-08T17:54:37+09:00",
+    "last_new_post_http_200_observed_kst": "2026-12-08T20:02:31+09:00",
+    "last_new_post_pages_run": 48024347729,
+    "last_new_post_pages_result": "success",
+    "timestamp_is_provisional": true,
+    "naver": {
+      "submission": "not_applicable_before_publication",
+      "index": "unverified"
+    }
+  },
+  "progress": {
+    "completed": 2,
+    "total": 20,
+    "next_item": 16,
+    "next_topic": "푸들 클린풋과 둥근 발컷, 발가락이 보이는 정도는 어떻게 다를까?",
+    "next_slot_kst": "2026-12-10T20:00:00+09:00",
+    "handoff": "이 초안만 이어서 진행. 병합 직전 원격 main, 당일 발행 여부, 최소 60분 및 중복을 재대조. 실제 게시 직전 KST로 새 글의 메타·BlogPosting·표시 작성일·사이트맵·내부 stamp를 맞추고 sync_catalog.py 재실행. 선행 글 편집과 자동 색인 중복 요청은 보류. 공개 확인 뒤 Pages·본문·홈·분류·사이트맵·RSS·이미지·모바일 및 네이버 접수 여부를 기록. 11번 사모예드 편은 이번 초안의 실제 공개 다음 정규 슬롯으로 이월."
+  },
+  "draft_checks": {
+    "passed": [
+      "본문 4,167자, 키워드 6회, 2열 비교표 5항목과 FAQ 4개",
+      "대표 160·320px 한글 가독성 및 본문 4장 장면·각 alt 직접 확인",
+      "새 분류·canonical·BlogPosting·사이트맵·카탈로그 발행값 일치, 내부 링크 4개 파일 존재 확인",
+      "scripts/sync_catalog.py --check 및 scripts/check_indexability.py . 통과"
+    ],
+    "pending": [
+      "모바일 브라우저 검수: 이 실행 환경에 Chromium 실행 파일이 없고 설치 다운로드가 차단됨. 배포 전 실제 뷰포트에서 표·강조·이미지·내부 링크 재확인.",
+      "공개 HTTPS·Pages·홈과 분류·RSS·네이버는 이후 실제 발행에서 확인."
+    ]
+  }
+}
