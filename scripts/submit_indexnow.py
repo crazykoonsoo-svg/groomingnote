@@ -107,6 +107,13 @@ def changed_urls(base):
     # Existing submission history for Siheung is unverified.
     if base == "548ab4ac8e98c1320e863aeca33b1f193895adb0":
         retired_daejeon_paths.add("/academy-guide/siheung-dog-grooming-academy-commute-comparison/")
+    # Do not repeat submissions for these existing pages without checking their history.
+    if base == "c91938954e970998bfe578a96cce0c30655a89e0":
+        retired_daejeon_paths.update({
+            "/career/dog-grooming-practical-exam-checklist/",
+            "/breeds/bichon-grooming/",
+            "/breeds/poodle-grooming/",
+        })
     return [HOST + path for path in sorted(paths - retired_daejeon_paths)]
 
 
