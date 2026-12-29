@@ -1,0 +1,37 @@
+{
+  "date_checked_kst": "2026-12-29",
+  "modified_kst": "2026-12-29T16:25:33+09:00",
+  "scope": "기존 글의 근거 확인과 독자용 안내 보강; 신규 글 발행 없음",
+  "items": [
+    {
+      "path": "/career/dog-grooming-practical-exam-checklist/",
+      "changes": "두 시험기관 준비기준 비교표, 사전 미용 작업의 감점·실격 구분 수정, 공식 출처 링크",
+      "sources": [
+        "https://www.pskkc.or.kr/sub.php?menu_number=413",
+        "https://www.pskkc.or.kr/sub.php?menu_number=472",
+        "https://pskkc.or.kr/sub.php?menu_number=478",
+        "https://www.gkapp.or.kr/Exam_pre_cautions",
+        "https://www.gkapp.or.kr/Exam_standards"
+      ]
+    },
+    {
+      "path": "/breeds/bichon-grooming/",
+      "changes": "미용 간격의 출처와 개별 차이 명시, 엉킴 관찰과 전문가 상담, 관련 글 연결",
+      "sources": [
+        "https://www.akc.org/dog-breeds/bichon-frise/",
+        "https://www.akc.org/expert-advice/dog-breeds/bichon-frise/",
+        "https://vcahospitals.com/know-your-pet/grooming-and-coat-care"
+      ]
+    },
+    {
+      "path": "/breeds/poodle-grooming/",
+      "changes": "엉킴 점검과 전문가 상담, 관련 글 및 관리 지침 출처 연결",
+      "sources": [
+        "https://www.akc.org/expert-advice/health/how-to-groom-a-standard-poodle/",
+        "https://www.akc.org/expert-advice/training/how-to-groom-a-dog/",
+        "https://vcahospitals.com/know-your-pet/grooming-and-coat-care"
+      ]
+    }
+  ],
+  "indexing_requests": "기존 접수 이력 확인 전 중복 제출하지 않음"
+}
