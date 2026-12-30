@@ -1,5 +1,22 @@
 [
   {
+    "path": "/homecare/dog-sporting-cut/",
+    "description": "강아지 스포팅컷 뜻과 몸통·다리 털 길이의 차이를 비교합니다. 푸들 공식 스포팅 클립과 생활미용을 구분하고 견종별 선택 기준, 미용 후 관리, 예약 시 확인할 내용을 정리합니다.",
+    "category": "미용",
+    "label": "애견미용정보",
+    "tags": "강아지 스포팅컷 스포팅 미용 푸들 비숑 전체미용 다리 털 가위컷",
+    "recent": true,
+    "card_label": "미용·털 관리",
+    "alt": "강아지 스포팅컷 문구와 짧은 몸통에 풍성한 다리 털을 남긴 살구색 푸들",
+    "width": "1200",
+    "height": "1200",
+    "title": "강아지 스포팅컷 뜻, 전체미용과 어떻게 다를까?",
+    "section": "homecare",
+    "published_at": "2026-12-30T15:24:33+09:00",
+    "topic": "grooming",
+    "image": "/assets/images/posts/dog-sporting-cut/hero.jpg"
+  },
+  {
     "path": "/career/dog-grooming-support-program-comparison/",
     "description": "애견미용 교육비를 알아볼 때 국민내일배움카드, 국민취업지원제도, 이바우펫 연맹 교육지원을 비교하세요. 신청 조건과 본인 부담액, 실견수업 확인 항목을 정리했습니다.",
     "category": "진로",

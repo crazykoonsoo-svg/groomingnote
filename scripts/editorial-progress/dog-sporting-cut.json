@@ -1,0 +1,117 @@
+{
+  "series": "별도 사용자 요청 — AI 검색 대응 신규 원고",
+  "status": "publication-approved",
+  "keyword": "강아지 스포팅컷",
+  "title": "강아지 스포팅컷 뜻, 전체미용과 어떻게 다를까?",
+  "url": "https://groomingnote.co.kr/homecare/dog-sporting-cut/",
+  "sources_checked": "2026-12-30",
+  "sources": {
+    "https://images.akc.org/pdf/breeds/standards/Poodle.pdf#page=2": "Sporting 공식 클립의 전시 허용 부문, 얼굴·발·목·꼬리 기부, 머리·꼬리 끝, 몸통 1인치 이하 및 다리의 길이 차이. 생활미용의 보편 규격으로 일반화하지 않음.",
+    "https://www.akc.org/expert-advice/grooming/how-to-groom-a-standard-poodle/": "전문 미용사의 푸들 피모 관리 및 엉킴 예방 안내.",
+    "https://www.akc.org/dog-breeds/Bichon-Frise/": "비숑의 지속적인 피모 관리, 매일 빗질 권고.",
+    "https://vcahospitals.com/city-cats/know-your-pet/grooming-and-coat-care-for-your-dog": "곱슬거나 긴 털의 정기적 빗질, 겨드랑이·다리 뒤쪽 확인, 강하게 당기지 않는 관리."
+  },
+  "duplicate_review": {
+    "main_sha": "440cf4a53b163360d546c97653f3725ebae214e5",
+    "pages_baseline": "https://github.com/crazykoonsoo-svg/groomingnote/actions/runs/52473323592",
+    "catalog_entries": 204,
+    "matching_public_article": null,
+    "checked": "원격 main 전체 경로 트리(비절단), 카탈로그, sitemap.xml, rss.xml, 열린 PR 목록과 sport 관련 브랜치, 공개 홈과 유사 글 2편 및 검색 결과. 원격 sitemap/RSS 직접 웹 조회는 실패하여 저장소 파일을 확인함.",
+    "open_prs": [
+      213,
+      200,
+      175,
+      110
+    ],
+    "https://groomingnote.co.kr/homecare/dog-grooming-length-6mm/": "클리퍼 표시 길이와 모질·작업 방향 차이. 본 초안은 스포팅 용어, 공식 클립과 생활미용의 구분 및 작업 범위와 스타일 차이.",
+    "https://groomingnote.co.kr/homecare/dog-grooming-types/": "서비스 범위와 포함 항목. 본 초안은 스포팅 스타일의 실루엣 및 부위별 요청·관리.",
+    "https://groomingnote.co.kr/breeds/poodle-grooming/": "푸들 미용 유형 전체, 램클립 언급. 본 초안은 스포팅컷 용어·공식 Sporting 클립을 중심으로 차별화.",
+    "https://groomingnote.co.kr/career/kapp-dog-grooming-practical-exam/": "실기시험 위그 램클립 준비, 본 초안은 보호자 생활미용."
+  },
+  "ai_briefing": {
+    "target_intents": [
+      "뜻",
+      "차이",
+      "가능 여부",
+      "방법",
+      "가격"
+    ],
+    "naver_live": "2026-12-30 네이버 실제 검색 (강아지 스포팅컷 뜻): AI 브리핑이 본문 정의, 특징 및 장단점, 스포팅과 전체 가위컷 비교표 및 네이버 블로그 출처 4건을 표시함. 그루밍노트 출처는 해당 화면에서 관찰되지 않음. 단일 검색 시점 기록이며 노출 보장·통계가 아님.",
+    "strategy": "검색 결과의 정의·특징·비교표 구조를 확인하고, 독립 근거 및 자체 비교 이미지, 공식 클립과 생활미용 구분, 전체미용(작업 범위)과 스타일 차이, 질문형 H2·FAQ·관련 내부 링크로 차별화. 인용 보장 없음."
+  },
+  "images": {
+    "generated": true,
+    "hero_review_sizes": [
+      160,
+      320
+    ],
+    "alt": [
+      {
+        "file": "hero.jpg",
+        "alt": "강아지 스포팅컷 문구와 짧은 몸통에 풍성한 다리 털을 남긴 살구색 푸들"
+      },
+      {
+        "file": "detail-1.jpg",
+        "alt": "다리 볼륨을 남긴 스포팅 스타일 푸들과 몸통·다리를 비슷한 길이로 정리한 푸들 비교"
+      },
+      {
+        "file": "detail-2.jpg",
+        "alt": "스포팅 스타일 푸들의 짧은 몸통과 볼륨을 남긴 다리를 표시한 옆모습"
+      },
+      {
+        "file": "detail-3.jpg",
+        "alt": "몸통과 다리의 길이 차이를 표현한 검은 푸들과 흰색 비숑 프리제"
+      },
+      {
+        "file": "detail-4.jpg",
+        "alt": "푸들 다리 털을 부드럽게 나누고 빗질 전 털뿌리를 확인하는 손"
+      }
+    ]
+  },
+  "publication": {
+    "pr": null,
+    "main_sha": null,
+    "pages_run": null,
+    "public_confirmed_kst": null,
+    "naver": {
+      "submission": "Pages 기존 IndexNow job 예정, 별도 수집 요청하지 않음",
+      "index": "unverified"
+    },
+    "note": "2026-12-30 사용자 개별 업로드 요청에 따라 공개 발행. 기존 자동 일정 및 PR #110 미변경. 배포 검증은 PR/Pages 실행 기록에 별도 작성.",
+    "published_at_kst": "2026-12-30T15:24:33+09:00"
+  },
+  "qa": {
+    "article_chars_whitespace_normalized": 2652,
+    "keyword_count": 2,
+    "h2_count": 7,
+    "faq_count": 2,
+    "table_count": 1,
+    "images_decoded": 5,
+    "internal_article_links": "5개 모두 원격 main 내 실제 index.html 경로 확인",
+    "mobile": "기존 사이트 CSS와 표 래퍼 및 이미지 크기/alt 검수. 로컬 Chromium 실행 파일 부재로 모바일 브라우저 실렌더 검증 미완료. 대표 160/320px는 직접 확인.",
+    "preview": "독립 HTML, 이미지 5장 임베드 및 디코딩 확인. 공개 발행 아님.",
+    "catalog_sync": "새 글 실제 sync_catalog.py 동기화 및 --check 통과, main 기존 204개 항목 순서·내용 보존; 전체 검사 Pages에서 수행",
+    "sitemap": "기존 URL 보존·중복 없음·신규 URL 및 대표 이미지 추가",
+    "related_backlink": "/homecare/dog-grooming-types/ 참고 링크 1개 추가"
+  },
+  "editing_revision": {
+    "date_kst": "2026-12-30",
+    "reason": "사용자 요청: 반복·분량 채우기 제거",
+    "previous_chars": 5219,
+    "current_chars": 2544,
+    "reduction_percent": 51.3,
+    "changes": "첫 문단, 비교표, 공식 기준, 부위별 상담, 견종별 적용, 관리, 실제 요청 예시 유지. 정의·요약 중복, 겹치는 FAQ·반복 일반론 삭제. FAQPage 동기화. 이미지 5장·출처·관련 내부 링크 유지."
+  },
+  "cta_revision": {
+    "date_kst": "2026-12-30",
+    "status": "publication-approved",
+    "placement": "몸통과 다리의 길이는 어떻게 정할까요? 말미",
+    "label": "이바우펫 애견미용 교육과정 보기",
+    "url": "https://evaw-pet-grooming.co.kr/",
+    "design": "기존 사이트 article-cta/CTA 버튼 CSS 사용, 모바일 100% 너비 대응 규칙 확인. 실화면 검수 미완료."
+  },
+  "source_style_revision": {
+    "date_kst": "2026-12-30",
+    "reason": "본문 AKC·VCA 기관명 직접 언급 삭제, 공식 전시 클립 기준 및 피모 관리 근거 유지, 참고자료·편집 기록 출처 유지."
+  }
+}
