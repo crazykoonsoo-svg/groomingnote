@@ -1,5 +1,22 @@
 [
   {
+    "path": "/homecare/dog-scissor-cut-vs-clipper-cut/",
+    "description": "강아지 가위컷과 클리퍼컷의 차이를 사진과 표로 비교합니다. 4kg 말티즈 미용비 예시로 얼굴컷 포함 여부와 길이 추가금을 살펴보고, 푸들·비숑·말티즈의 부위별 주문법을 알아보세요.",
+    "category": "미용",
+    "label": "애견미용정보",
+    "tags": "강아지 가위컷 클리퍼컷 기계컷 강아지 미용 가격 스포팅 얼굴컷",
+    "recent": true,
+    "card_label": "미용·털 관리",
+    "alt": "가위컷과 클리퍼컷 문구 옆의 흰 말티즈와 탁자 위의 미용 가위와 클리퍼",
+    "width": "1200",
+    "height": "1200",
+    "title": "강아지 가위컷과 클리퍼컷 차이, 가격은 왜 다를까?",
+    "section": "homecare",
+    "published_at": "2027-01-02T14:33:23+09:00",
+    "topic": "grooming",
+    "image": "/assets/images/posts/dog-scissor-cut-vs-clipper-cut/hero.jpg"
+  },
+  {
     "path": "/homecare/dog-sporting-cut/",
     "description": "강아지 스포팅컷 뜻과 몸통·다리 털 길이의 차이를 비교합니다. 푸들 공식 스포팅 클립과 생활미용을 구분하고 견종별 선택 기준, 미용 후 관리, 예약 시 확인할 내용을 정리합니다.",
     "category": "미용",

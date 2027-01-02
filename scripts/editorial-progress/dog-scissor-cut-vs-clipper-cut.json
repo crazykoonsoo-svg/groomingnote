@@ -1,0 +1,87 @@
+{
+  "series": "개별 요청 원고 · 미용 방식 비교",
+  "status": "publication-approved",
+  "title": "강아지 가위컷과 클리퍼컷 차이, 가격은 왜 다를까?",
+  "url": "https://groomingnote.co.kr/homecare/dog-scissor-cut-vs-clipper-cut/",
+  "published_at": "2027-01-02T14:33:23+09:00",
+  "keyword": "강아지 가위컷",
+  "category": "미용·털 관리",
+  "sources_checked": "2027-01-02",
+  "sources": {
+    "https://hanasalon.kr/prices": "소형견 4kg 이하 기계컷 5만 원, 스포팅 8만 원, 얼굴컷 포함 가위컷 10만 원. 1cm 추가 5천 원을 합친 5만 5천 원은 한 매장 예시이며 특정 얼굴 디자인 요금을 임의로 더하지 않음.",
+    "https://oneulah.com/pricing/grooming": "스포팅과 전체 가위컷의 작업 범위, 소요 시간, 엉킴에 따른 요금 변동. 위 가격 계산에는 사용하지 않음.",
+    "https://www.wahlpro.com/amfile/file/download/file/2982/product/6645/": "날에 부착하는 가이드 콤의 길이 선택 기능",
+    "https://www.groomertogroomer.com/the-theodore-an-updated-teddy-trim/": "몸통에 클리퍼와 덧빗을 쓰고 다리와 발을 가위로 정리하는 예시",
+    "https://images.akc.org/pdf/breeds/standards/Poodle.pdf": "푸들의 곱슬 털",
+    "https://images.akc.org/pdf/breeds/standards/BichonFrise.pdf": "비숑 피모의 질감 및 둥근 윤곽",
+    "https://images.akc.org/pdf/breeds/standards/Maltese.pdf": "말티즈 피모의 특성",
+    "https://vcahospitals.com/know-your-pet/grooming-and-coat-care-for-your-dog": "엉킴을 가위로 자르지 않도록 안내",
+    "https://www.akc.org/expert-advice/health/how-to-groom-a-standard-poodle/": "빗질과 상처 발견 시 진료 문의"
+  },
+  "duplicate_review": {
+    "main_sha": "a3a0b3ac635cc236857ff7c5b291f7e9ea48a2a0",
+    "catalog_entries": 205,
+    "pages_baseline": "https://github.com/crazykoonsoo-svg/groomingnote/actions/runs/53227597614",
+    "open_prs": [
+      213,
+      200,
+      175,
+      110
+    ],
+    "matching_public_article": null,
+    "/homecare/dog-sporting-cut/": "몸통과 다리의 실루엣을 설명하는 글. 이번에는 도구별 작업과 가격을 비교한다.",
+    "/homecare/dog-grooming-cost/": "일반 견적과 유지비 중심. 새 글에는 같은 매장의 체중 구간과 길이 옵션 계산을 담았다.",
+    "/homecare/dog-grooming-length-6mm/": "털 길이가 달라 보이는 이유 중심. 새 글은 가이드 콤의 역할과 요금을 연결한다.",
+    "/homecare/how-to-request-dog-grooming-style/": "사진으로 주문하는 방법. 새 글은 다리 모양만 바꾼 두 견적을 요청하는 문장을 제시한다."
+  },
+  "images": {
+    "generated": true,
+    "hero_review_sizes": [
+      160,
+      320
+    ],
+    "assets": [
+      {
+        "file": "hero.jpg",
+        "alt": "가위컷과 클리퍼컷 문구 옆의 흰 말티즈와 탁자 위의 미용 가위와 클리퍼",
+        "width": 1200,
+        "height": 1200
+      },
+      {
+        "file": "detail-1.jpg",
+        "alt": "얼굴은 비슷하지만 왼쪽은 몸과 다리 털이 풍성하고 오른쪽은 짧은 갈색 푸들 옆모습",
+        "width": 1200,
+        "height": 838
+      },
+      {
+        "file": "detail-2.jpg",
+        "alt": "미용 가위는 볼과 다리 윤곽을, 클리퍼는 몸통 길이를 다듬고 가이드 콤은 남길 길이를 조절한다고 설명한 그림",
+        "width": 1200,
+        "height": 790
+      },
+      {
+        "file": "detail-3.jpg",
+        "alt": "비숑의 몸통에는 등 길이, 다리에는 굵기와 발끝 모양, 얼굴에는 볼의 폭과 턱 밑 길이를 표시한 그림",
+        "width": 1200,
+        "height": 790
+      },
+      {
+        "file": "detail-4.jpg",
+        "alt": "푸들의 도톰한 앞다리, 비숑 프리제의 둥근 머리와 어깨선, 말티즈의 귀 끝과 짧은 턱 밑 비교",
+        "width": 1200,
+        "height": 1000
+      },
+      {
+        "file": "detail-5.jpg",
+        "alt": "한 매장의 4kg 말티즈 미용 요금 예시. 기계컷 5만 원, 스포팅 8만 원, 얼굴컷을 포함한 가위컷 10만 원",
+        "width": 1200,
+        "height": 850
+      }
+    ]
+  },
+  "cta": "https://evaw-pet-grooming.co.kr/curriculum/",
+  "related_link_from": "/homecare/dog-sporting-cut/",
+  "faq_count": 3,
+  "internal_links": 4,
+  "editorial_note": "요금은 특정 매장 예시. 예약 문자와 사진은 설명용이며 실제 상담 후기나 고객 사례가 아님."
+}
